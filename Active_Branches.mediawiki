@@ -1,0 +1,8 @@
+== c-interface ==
+This branch is for developing the 3D C interface.  The C interface exposes the BoxMG C++ API to C by wrapping the C++ objects with opaque handles that can be given to an application written in C.
+
+== perf-model ==
+This branch is where a baseline parallel performance model for BoxMG cycling is being developed.  The plan is to use this model to make decisions on redistributing coarse problems.
+
+== redist ==
+This branch is being used to implement a strategy for redistributing coarse problems in parallel.
