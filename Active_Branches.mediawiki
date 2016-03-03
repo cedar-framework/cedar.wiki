@@ -6,3 +6,6 @@ This branch is where a baseline parallel performance model for BoxMG cycling is 
 
 == cg-redist ==
 This branch is being used to implement a strategy for redistributing coarse problems in parallel.
+
+== tests-3d ==
+This branch is being used to implement, debug, and test a simple 3D case.
