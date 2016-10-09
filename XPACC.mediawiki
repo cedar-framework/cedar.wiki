@@ -1,0 +1,8 @@
+== Needs ==
+* 3D
+* Periodic
+* Plane (or possibly line) relaxation
+* C interface
+* PETSc interface
+
+== Relevant Bugs ==
