@@ -6,4 +6,4 @@
 * PETSc interface
 
 == Relevant Bugs ==
-[[https://github.com/cedar-mill/cedar-mill/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22XPACC+Support%22|XPACC Support Milestone]]
+[[XPACC Support|https://github.com/cedar-mill/cedar-mill/milestone/2]]
