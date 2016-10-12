@@ -1,6 +1,6 @@
 == Needs ==
 * 3D
-* Periodic
+* Periodic boundary conditions
 * Plane (or possibly line) relaxation
 * C interface
 * PETSc interface
