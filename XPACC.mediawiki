@@ -1,9 +1,0 @@
-== Needs ==
-* 3D
-* Periodic boundary conditions
-* Plane (or possibly line) relaxation
-* C interface
-* PETSc interface
-
-== Relevant Bugs ==
-[[XPACC Support|https://github.com/cedar-mill/cedar-mill/milestone/2]]
